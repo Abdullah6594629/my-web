@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <!-- <button id="btn">CLICK ME!</button>
+        
+          <script>
+                 document.getElementById("btn").addEventListener("click", function(){
+                      alert("button clicked");
+                 });
+          </script> -->
+
+              <!-- <div id="box" style="width: 520px; height: 520px; background-color: rgb(73, 170, 255);">
+
+              </div>
+
+                 <script>
+                       const box= document.getElementById("box");
+
+                    //    mouse over
+                      box.addEventListener("mouseover", ()=>{
+                          box.style.background= "green";
+                      })
+
+                    //   mouse out
+                      box.addEventListener("mouseout", ()=>{
+                          box.style.background= "red";
+                      })
+                 </script> -->
+<!-- 
+                     <input type="text" id="name">
+                         
+                         <script>
+                      document.getElementById("name").addEventListener("keydown", ()=>{
+                          console.log("You pressed a key");
+                          
+                      });
+
+                      document.getElementById("name").addEventListener("keyup", ()=>{
+                          console.log("You released a key");
+                          
+                      });
+                      
+                         </script> -->
+
+                          <form id="myForm">
+                                  <input type="text" id="name" placeholder="Enter username">
+                                   <button type="submit">Submit</button>
+                          </form>
+
+                           <script>
+                                document.getElementById("myForm").addEventListener("submit", function(e){
+                                    e.preventDefault();  //store page reload
+                                    alert("Form Submitted successfully");
+                                })
+                           </script>
+</body>
+</html>
